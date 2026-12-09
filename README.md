@@ -27,6 +27,20 @@ Company wants to know - Which Category is selling more? Which Region is giving m
 ## 📁 Files in this Repo
 - README.md - Project Details
 - Superstore Dashboard Screenshot - Dashboard Image
+  ## Files in this Project
+- `Superstore Dashboard.pbix` - Main Power BI Dashboard file
+- `Superstore Dashboard and slicer.pbix` - Dashboard with Slicer for Region-wise filtering
+- `Superstore_Dashboard.png` - Dashboard Screenshot
+
+## Dashboard Preview
+![Superstore Sales Dashboard](Superstore_Dashboard.png)
+
+## Key Features
+- Slicer used for Region-wise filtering - West, East, Central, South
+- KPI Cards - Total Sales, Total Profit, Total Orders
+- DAX Measures used for Sales, Profit calculation
+- Bar Chart - Sales by Category
+- Donut Chart - Sales by Region
 
 ## 👩‍💻 Author
 **Annapurna Velpula**
